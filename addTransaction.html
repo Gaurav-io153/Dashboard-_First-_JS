@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add transaction</title>
+    <link rel="stylesheet" href="dashboard_Website_JS.css">
+    <style>
+        html {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .contaner {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        input {
+            width: 200px;
+            height: 50px;
+            margin:10px 0px 10px 0px ;
+        }
+
+        select {
+            margin:10px 0px 10px 0px ;
+        }
+
+        #TypeTransaction ,#categoryRecomtation {
+            width: 80px;
+            height: 50px;
+        }
+
+        #inputCategory {
+            width: 200px;
+            height: 50px;
+            padding: 0px;
+        }
+
+        #inputDate {
+            width: 150px;
+        }
+
+        #inputTransactionName {
+            width: 200px;
+        }
+
+        label {
+            padding-right: 105px;
+        }
+
+        #ITN {
+            padding-right: 10px;
+        }
+
+        #IA {
+            padding-right: 83px;
+        }
+
+        #iCategory {
+            padding-right: 35px;
+        }
+
+        .backHome {
+            width: 100px;
+            height: 40px;
+        }
+
+        .submitButton {
+            width: 100px;
+            height: 30px;
+            margin-left: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="contaner">
+        <button class="backHome"><a href="dashboard_Website_JS.html">Back to Dashboard</a></button>
+        <form id="addTransactionFrom" action="Add transaction">
+            <label id="ITN" for="inputTransactionName">Transaction name :</label>
+            <input id="inputTransactionName" type="text" placeholder="Enter transaction name :">
+            <br>
+            <label id="IA" for="inputAmount">Amount :</label>
+            <input id="inputAmount" type="number" placeholder="Enter Amount :">
+            <br>
+            <label id="iCategory" for="inputCategory">Enter category :</label>
+            <select name="category" id="categoryRecomtation">
+                <option value="Food">Food</option>
+                <option value="travel">Travel</option>
+                <option value="shopping">Shopping</option>
+                <option value="work">Work</option>
+                <option value="personal">Personal</option>
+            </select>
+            <br>
+            <label for="TypeTransaction">Type :</label>
+            <select name="Type" id="TypeTransaction">
+                <option value="income">income</option>
+                <option value="expense">expense</option>
+            </select>
+            <br>
+            <label for="inputDate">Date :</label>
+            <input id="inputDate" type="date" placeholder="Enter Date :">
+            <br>
+            <button class="submitButton" type="submit">Submit</button>
+        </form>
+    </div>
+    <script src="addTransaction_JS.js"></script>
+</body>
+</html>

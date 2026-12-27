@@ -1,0 +1,579 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button:active {
+    border-color:black ;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:active {
+    color: black;
+}
+
+pre {
+    color: gray;
+}
+
+.contaner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+aside {
+    height: 100vh;
+    width: 12%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+}
+aside,.logoContaner,.asideNavContaners,.Aside_Menu_LinksContaner,.Nav_help_logout_Contaner,.night_light_active_contaner {
+    background-color: lightgray;
+}
+
+.logoContaner {
+    height: 50px;
+    width: 100%;
+    padding-top:10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.logoimage {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid gray;
+    font-size: 2rem;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logoName {
+    width: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.asideNavContaners {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 75%;
+}
+
+.Aside_Menu_LinksContaner {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-width: 190px;
+    max-width: 110px;
+    justify-content: center;
+    align-items: center;
+}
+
+.allNav {
+    border-radius: 25px;
+    height: 50px;
+    width: 100%;
+    color: rgba(0, 0, 0, 0.77);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+.active {
+    color: white;
+    background-color: rgba(77, 77, 244, 0.485);
+}
+
+.allNavLinkactive {
+    color: white;
+}
+
+.allNavLink {
+    padding: 5px;
+}
+
+.allNavLink:hover {
+    color: white;
+}
+
+.allNav:hover {
+    background-color: rgb(77, 77, 244);
+    color: white;
+}
+
+.night_light_active_contaner {
+    display: flex;
+    width: 45%;
+    height: 60px;
+    border: 2px solid gray;
+    border-radius: 50px;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.night_light_active_contanerLight ,.night_light_active_contanerNight {
+    height: 50px;
+    width: 50px;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+.night_light_active_contanerLight {
+    background-color:  rgba(77, 77, 244);
+}
+
+.night_light_active_contanerLight:hover,.night_light_active_contanerNight:hover {
+    background-color: gray;
+}
+
+/* aside there done*/
+                                 /* MAIN START */
+main {
+    margin-left: 180px;
+    padding: 10px;
+    width: 83%;
+}
+.main_top_contaner {
+    background-color: whitesmoke;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.main_top_contaner_heading {
+    width: 100%;
+    min-height: 70px;
+    height: 70px;
+    padding:10px 0px 10px 0px;
+    display: flex;
+    justify-content: space-between;
+}
+.main_top_contaner_heading_Text_Contaner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 60px;
+}
+
+
+
+.main_top_contaner_heading_Text_Contaner_title {
+    font-family:Arial, Helvetica, sans-serif
+}
+.main_top_contaner_heading_navContaner {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 280px;
+    flex-wrap: wrap;
+}
+
+.searchInfo,.seeNotifications {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid gray;
+    text-align: center;
+}
+
+.searchInfo:focus {
+    width: auto;
+    padding-right: 10px;
+    border-radius: 0px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    bottom: 50%;
+}
+
+.main_top_contaner_heading_navContaner_heroContaner_image {
+    width: 35px;
+    height: 35px;
+    background-color: grey;
+    border-radius: 50%;
+}
+.main_top_contaner_heading_navContaner_heroContaner {
+    width: 180px;
+    border:2px solid gray;
+    height: 38px;
+    border-radius: 50px;
+    display: flex;
+    padding: 2px;
+    justify-content: space-evenly;
+}
+
+.main_top_contaner_middle_All_active_contaner {
+    display: flex;
+    justify-content: space-between;
+    height: auto;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.main_top_contaner_All_active_contaner_monthCantaner {
+    display: flex;
+    justify-content: space-between;
+    width: 170px;
+    height: auto;
+    flex-wrap: wrap;
+}
+
+.main_top_contaner_All_active_contaner_monthCantaner_WidgetsContaner {
+    display: flex;
+    justify-content: space-between;
+    width: 320px;
+}
+
+.main_top_contaner_All_active_contaner_monthCantaner_dataActive {
+    width: 50px;
+    height: 50px;
+    border: 2px solid gray;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main_top_contaner_All_active_contaner_monthCantaner_dataMonthActive {
+    width: 90px;
+    height: 50px;
+    border: 2px solid gray;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main_top_contaner_All_active_contaner_monthCantaner_WidgetsContaner_manageActive ,.main_top_contaner_All_active_contaner_monthCantaner_WidgetsContaner_AddWidgets {
+    width: 150px;
+}
+
+.main_top_contaner_All_active_contaner_monthCantaner_WidgetsContaner_AddWidgets {
+    background-color: rgba(77, 77, 244, 0.585);
+    color: white;
+}
+
+.main_top_contaner_All_active_contaner_monthCantaner_WidgetsContaner_AddWidgets:active {
+    background-color: rgba(77, 77, 244);
+}
+
+.main_top_contaner_CardsContaner {
+    padding:10px 0px 10px 0px ;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.main_top_contaner_CardsContaner_AllCard {
+    width: 200px;
+    height: 120px;
+    padding: 10px;
+    border: 2px solid gray;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.main_top_contaner_CardsContaner_allCardHeader {
+    display: flex;
+    justify-content: space-between;
+}
+
+.AllNewInformationPage {
+    width: 50px;
+    height: 50px;
+    border: 2px solid gray;
+    border-radius: 50%;
+    
+}
+
+.main_top_contaner_CardsContaner_allCardNewpage {
+    margin-top: -20px;
+    margin-right: -20px;
+}
+
+.main_top_contaner_CardsContaner_balanceCard_AllNextMonthCmparing_Contaner {
+    width: 165px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main_top_contaner_CardsContaner_balanceCard_AllNextMonthCmparing_Contaner_Allpersantage {
+    color: green;
+    background-color: rgba(32, 190, 27, 0.266);
+    border-radius: 40px;
+    text-align: center;
+    width: 65px;
+}
+
+.main_top_contaner_CardsContaner_balanceCard_NextMonthCmparing_Contaner_Income_persantage {
+    color: red;
+    background-color: rgba(254, 126, 126, 0.682);
+}
+
+
+/* Top Done */
+/* Middle Start */
+.middle_contaner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    height: auto;
+    padding: 15px;
+    gap: 10px;
+}
+
+.middle_contaner_graphyContaner_header {
+    display: flex;
+    height: 55px;
+    justify-content: space-between;
+}
+
+.middle_contaner_graphyContaner {
+    border:2px solid gray;
+    min-width: 780px;
+    height: 280px;
+    border-radius: 25px;
+    padding: 15px;
+}
+.middle_contaner_graphyContaner_graphy {
+    border:2px solid gray;
+    border-radius: 25px;
+    width:auto;
+    height: 220px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: brown;
+}
+
+.middle_contaner_graphyContaner_header_Ol {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding-left: 20px;
+}
+
+.middle_contaner_graphyContaner_header_Ol_income ,.middle_contaner_graphyContaner_header_Ol_expense {
+    margin: 0px;
+    padding-left: 10px;
+
+}
+.middle_contaner_graphyContaner_header_Ol_income::marker {
+    color:darkslateblue;
+}
+
+.middle_contaner_graphyContaner_header_Ol_expense::marker {
+    color: rgba(68, 60, 122, 0.578);
+}
+
+.middle_contaner_graphyContaner_header_activeContaner_allAccounts,.middle_contaner_graphyContaner_header_activeContaner_ThisYear {
+    width: 100px;
+    height: 30px;
+    border: 2px solid gray;
+    background-color: white;
+    border-radius: 25px;
+}
+
+.middle_contaner_cricleGraphyContaner {
+    border: 2px solid gray;
+    border-radius: 25px;
+    width: auto;
+    padding: 15px;
+}
+
+.middle_contaner_cricleGraphyContaner_heding {
+    display: flex;
+    justify-content: space-between;
+}
+
+.middle_contaner_cricleGraphyContaner_linkToSeeInfromation {
+    margin-top: -10px;
+    margin-right: -10px;
+}
+
+.middle_contaner_cricleGraphyContaner_infromationContaner {
+    display: flex;
+    justify-content: space-between;
+}
+
+li {
+    height: 20px;
+    margin: 5px 0px 10px 15px ;
+}
+
+li::marker {
+    font-size: 2rem;
+    padding-left: 15px;
+}
+
+.middle_contaner_cricleGraphyContaner_infromationContaner_Cofe::marker {
+    color: darkslateblue;
+}
+
+.middle_contaner_cricleGraphyContaner_infromationContaner_Entertainment::marker {
+    color: rgba(71, 61, 132, 0.782);
+}
+.middle_contaner_cricleGraphyContaner_infromationContaner_invertmentes::marker {
+    color:rgba(226, 221, 221, 0.822);
+}
+.middle_contaner_cricleGraphyContaner_infromationContaner_Health::marker {
+    color:gray;
+}
+
+.middle_contaner_cricleGraphyContaner_infromationContaner_Travelling::marker {
+    color: lightgray;
+}
+
+ul {
+    width: 170px;
+}
+
+.middle_contaner_cricleGraphyContaner_Graphy {
+    width: 180px;
+    height: 180px;
+    border: 2px solid gray;
+    border-radius: 50%;
+
+}
+
+/* Middle Done */
+
+/* Bottom Start */
+
+.bottom_contaner {
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0px 10px;
+    gap: 10px;
+}
+
+.bottom_contaner_recentTransactionContaner {
+    border:2px solid gray;
+    width:auto;
+    height: auto;
+    border-radius: 25px;
+    padding: 15px;
+}
+
+.bottom_contaner_recentTransactionContaner_headerContaner {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+
+table {
+    min-height:260px;
+    min-width:730px;
+}
+
+th {
+    color: gray;
+}
+
+td {
+    text-align: center;
+}
+
+.bottom_contaner_GoalsContaner {
+    border: 2px solid gray;
+    border-radius: 25px;
+    width: 35%;
+    padding: 15px;
+}
+
+.bottom_contaner_GoalsContaner_header {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 10px;
+}
+
+.bottom_contaner_GoalsContaner_Contaten {
+    padding-top: 10px;
+    height: auto;
+    width: auto;
+}
+
+.bottom_contaner_GoalsContaner_Contaten_macbookContaner ,.bottom_contaner_GoalsContaner_Contaten_NewCarContaner ,.bottom_contaner_GoalsContaner_Contaten_NewHourseContaner {
+    display: flex;
+    justify-content: space-between;
+}
+
+.bottom_contaner_GoalsContaner_Contaten_macbook_Price ,.bottom_contaner_GoalsContaner_Contaten_NewCarContaner_NewCarPrice ,.bottom_contaner_GoalsContaner_Contaten_NewHourseContaner_newHoursePrice {
+    color: darkslateblue;
+}
+
+.bottom_contaner_GoalsContaner_Contaten_macbook_graphy_graphy,.bottom_contaner_GoalsContaner_Contaten_NewCarContaner_NewCar_Graphy_graphy ,.bottom_contaner_GoalsContaner_Contaten_NewHourseContaner_newHourseGraphy_graphy {
+    width: 100%;
+    height: 35px;
+}
+
+@media (max-width:1245px) {
+    .Aside_Menu_LinksContaner {
+        min-width: 150px;
+    }
+    .allNav {
+        max-width:100px;
+    }
+}
+
+
+@media (max-width:1180px) {
+    .middle_contaner_graphyContaner {
+        width: 100%;
+    }
+    .bottom_contaner_recentTransactionContaner {
+        width: 100%;
+    }
+}
+
+@media (max-width:1100px) {
+    main {
+        margin-left: 140px;
+    }
+}
+
+@media (max-width:750px) {
+    main {
+        margin-left: 120px;
+    }
+}
+
+@media (max-width:810px) {
+    .main_top_contaner_heading {
+        height: 110px;
+    }
+}
+
+
+/* CSS Done 16-11-26 in 21-11-26 */
